@@ -1,0 +1,11 @@
+{
+  "name": "github-activity",
+  "version": "1.0.0",
+  "description": "CLI to fetch and display recent Github user activity",
+  "main": "github-activity.js",
+  "bin": {
+    "github-activity": "./github-activity.js"
+  },
+  "type": "commonjs",
+  "license": "MIT"
+}
